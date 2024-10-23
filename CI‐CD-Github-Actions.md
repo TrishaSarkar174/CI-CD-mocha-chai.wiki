@@ -49,13 +49,14 @@ Your project should have the following structure:
 
 <p align="center">
   <a>
-    <img src=" images/projectStructure.PNG" alt="Project Structure" width="500"/>
+    <img src=" images/projectStructure.PNG" alt="Project Structure" width="300"/>
   </a>
 </p>
 
 
-- `module1.js`, `module2.js`, and `module3.js`: JavaScript files representing your modules.
-- `tests/`: Contains Jest test files for each module.
+- **`module1.test.mjs`**: Contains tests for the features and functions of `module1.mjs`.
+- **`module2.test.mjs`**: Contains tests for the features and functions of `module2.mjs`.
+- **`module3.test.mjs`**: Contains tests for the features and functions of `module3.mjs`.
 - `package.json`: Project's package configuration file.
 - `.github/workflows/ci.yml`: The GitHub Actions CI configuration file.
 
